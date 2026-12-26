@@ -1,0 +1,16 @@
+{
+  "name": "tulika-3d-test",
+  "private": true,
+  "type": "module",
+  "description": "Phase 0 trial: one 10-second 3D shot made only by code (three.js, rendered frame by frame).",
+  "scripts": {
+    "build": "node build.mjs",
+    "sound": "node make-sound.mjs",
+    "render": "node render.mjs beauty",
+    "stills": "node stills.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.188.0"
+  }
+}

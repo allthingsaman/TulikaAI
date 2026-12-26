@@ -16,3 +16,8 @@
   [docs/knowledge/earning-from-ai-videos.md](docs/knowledge/earning-from-ai-videos.md) (it is its own file, not a
   part of the next one, so it is easy to find). The recipe, the models, what runs on a 4 GB laptop and what a
   minute costs: [docs/knowledge/ai-filmmaking.md](docs/knowledge/ai-filmmaking.md).
+- **26 Dec 2026, part 4, 3D made by code, and the "blueprint":** what each free library is for, what code can and
+  can't show, and a rough 3D scene as the guide for an AI video model:
+  [docs/knowledge/code-3d.md](docs/knowledge/code-3d.md). One real trial on the laptop,
+  [phase0/3d-test](phase0/3d-test/README.md): a 10-second shot with a camera move, light effects and sound renders in
+  31 seconds on the NVIDIA card (10 minutes on the built-in graphics), the same file every run.

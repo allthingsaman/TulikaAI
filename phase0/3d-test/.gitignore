@@ -1,0 +1,9 @@
+# made again by a command (npm install, node build.mjs, node make-sound.mjs, a render)
+node_modules/
+.hyperframes/
+scratch/
+hf/scene.bundle.js
+hf/assets/soundtrack.wav
+hf/renders/
+hf/snapshots/
+*.log
