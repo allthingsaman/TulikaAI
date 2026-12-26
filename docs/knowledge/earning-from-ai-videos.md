@@ -215,8 +215,8 @@ Singh's case (Bombay, 2024) the court stopped AI voice copies and protected "voc
 [ARIJIT]. In January 2026 the Delhi High Court ordered down a whole AI-made film with a real person as its
 lead.
 
-**Voices.** Copying your own voice breaks no Indian rule we found. A voice actor's voice needs written consent
-that names AI copying.
+**Voices.** Copying your own voice breaks no Indian rule we found, but the declaration above still applies when the copy
+sounds real. Recording yourself needs no declaration. A voice actor's voice needs written consent that names AI copying.
 
 **Paid videos.** A paid video needs a clear label such as "Ad" or "Sponsored", shown up front [ASCI], and
 YouTube's paid-promotion box ticked [Y19].

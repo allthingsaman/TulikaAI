@@ -278,7 +278,7 @@ new data file. It is a good-looking demo, not cinema: the houses are plain boxes
 to white. The sound was checked by its loudness only; nobody had listened to it when this was written.
 
 **The practical find:** the engine has to be told to use the NVIDIA card. It then draws 3D about 19 times faster than
-on the built-in chip. The switch is one undocumented setting, so an update of the driver could end it.
+on the built-in chip (our sum: 31 seconds against 10 minutes, the slow run measured once). The switch is one undocumented setting, so an update of the driver could end it.
 
 **For the blueprint:** the free half of the idea is proven on this laptop. The camera, the depth and the outlines come
 out of the same scene in about 90 seconds. The painting half was not tried: it costs money.

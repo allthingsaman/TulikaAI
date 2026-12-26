@@ -38,7 +38,8 @@ Decide from the idea and write it into the film's plan as `"kind"`. One of:
 
 ## The steps of every film
 
-No step starts before the one above it is done. Steps 4 and 7 need the creator's yes.
+No step starts before the one above it is done. The creator says yes four times: to the story (step 4), to the look
+(step 5), to the rough film and its price (step 7), and to the finished film (step 12).
 
 | # | Step | What is decided here |
 |---|---|---|
@@ -46,14 +47,14 @@ No step starts before the one above it is done. Steps 4 and 7 need the creator's
 | 2 | The logline | The film in one or two sentences: who, what they want, what is in the way, what is lost (rule 1) |
 | 3 | The story | The ending first, then the outline (rule 6), then the scenes with every spoken line, and what is heard |
 | 4 | **The creator's yes** | The creator reads the story and approves it or changes it. Until then no picture is made |
-| 5 | Cast and places | Every character, place and prop named once, with a fixed look. The colour script (rule 46) |
+| 5 | Cast and places | Every character, place and prop named once, with a fixed look. The colour script (rule 46). **The creator's yes** to the look |
 | 6 | The shot list | For every scene the three questions (rule 15), its beats, and one filled shot form per beat |
 | 7 | The storyboard or the rough 3D scene | One rough still per shot, in order, with a rough voice and rough timing: the whole film, cheap. **The creator's yes** again |
 | 8 | The voice | The narrator and the characters, recorded or made; the film's timing now follows the voice |
 | 9 | The pictures | Final stills, drawn animation, 3D shots, the few costly moving shots. Cheapest means first |
 | 10 | The sound | Ambience, effects, music, silence (rules 56 to 62) |
 | 11 | The edit | Lengths, joins, pace (rules 48 to 55); loudness (rule 61) |
-| 12 | The check | "Before the film is shown: the director's checklist" |
+| 12 | The check | "Before the film is shown: the director's checklist". Then the creator watches it: **the creator's yes** |
 
 Why this order: studios make a film many times as cheap drawings before they make it once at full cost. One studio
 draws each scene at least five ways and up to 80,000 boards for a film [S30]. Film crews build rough 3D scenes of

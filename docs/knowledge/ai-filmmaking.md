@@ -139,6 +139,9 @@ first frame of the next. Long chains slowly change colour and face, so chains ar
   small "pocket" models that run on the processor, IndicF5). [S12] [S13] Their Hindi has few independent
   tests. In the one large listening test with native speakers, the only open model that took part came last,
   behind the paid voices. [S14] So Tulika must let the creator listen and choose.
+- **One bigger open model works too.** Maya 2 Native (Apache 2.0) can copy a voice from a few seconds. Its makers say it
+  peaks at about 9.2 GB of graphics memory; compressed to 8 bits it ran on our 4 GB card, about 6 seconds a take
+  (measured on 26 Dec 2026).
 - **Lips.** For a drawn character, a small free program (Rhubarb) picks mouth shapes from the sound, and
   code swaps the mouth. It works for any language in its sound-only mode. [S15] One open model for real
   mouth movement (MuseTalk) has been shown by its makers on a 4 GB card. [S16] Nobody has published a test

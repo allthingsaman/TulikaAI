@@ -6,7 +6,7 @@
   their own pages. The lessons, without names: [docs/knowledge/what-exists.md](docs/knowledge/what-exists.md).
   The full report stays on the owner's computer (`private/research/1-tools.md`).
 - **26 Dec 2026, part 2, filmmaking itself:** the director's rulebook,
-  [data/filmmaking-playbook.md](data/filmmaking-playbook.md): 90 numbered rules, each with its reason and source,
+  [data/filmmaking-playbook.md](data/filmmaking-playbook.md): 90 numbered rules, each with its reason and most with a source,
   for 7 kinds of film, the 12 steps of every film, the shot form (8 fields with fixed choices) and a checklist.
   The explanations in simple words: [docs/knowledge/filmmaking.md](docs/knowledge/filmmaking.md). 13 rules are
   marked `[est.]`: starting points of our own, to be tested on real films.
@@ -21,3 +21,7 @@
   [docs/knowledge/code-3d.md](docs/knowledge/code-3d.md). One real trial on the laptop,
   [phase0/3d-test](phase0/3d-test/README.md): a 10-second shot with a camera move, light effects and sound renders in
   31 seconds on the NVIDIA card (10 minutes on the built-in graphics), the same file every run.
+- **26 Dec 2026, part 5, what it all means:** [docs/research.md](docs/research.md), the choices that came out of the
+  research and why. The README shows the state. The playbook's 12 steps now name the creator's four yeses (the story,
+  the look, the rough film with its price, the finished film). The suggested plan and its questions stay with the
+  owner until they are talked through (`private/research/READ-ME-FIRST.md`).
