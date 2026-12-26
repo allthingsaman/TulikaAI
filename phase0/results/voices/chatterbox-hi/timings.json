@@ -1,0 +1,50 @@
+{
+ "model": "Chatterbox Multilingual V3 Hindi",
+ "device": "cuda",
+ "load_s": 140.9,
+ "gpu_memory_peak_gb": 3.6,
+ "lines": [
+  {
+   "line": 1,
+   "mood": "calm",
+   "audio_s": 5.56,
+   "made_in_s": 15.31,
+   "x_realtime": 0.36
+  },
+  {
+   "line": 2,
+   "mood": "excited",
+   "audio_s": 7.36,
+   "made_in_s": 5.12,
+   "x_realtime": 1.44
+  },
+  {
+   "line": 3,
+   "mood": "sad",
+   "audio_s": 6.28,
+   "made_in_s": 4.47,
+   "x_realtime": 1.4
+  },
+  {
+   "line": 4,
+   "mood": "hinglish",
+   "audio_s": 7.44,
+   "made_in_s": 5.19,
+   "x_realtime": 1.43
+  },
+  {
+   "line": 5,
+   "mood": "numbers",
+   "audio_s": 6.88,
+   "made_in_s": 4.79,
+   "x_realtime": 1.44
+  },
+  {
+   "line": 6,
+   "mood": "suspense",
+   "audio_s": 5.12,
+   "made_in_s": 3.73,
+   "x_realtime": 1.37
+  }
+ ]
+}

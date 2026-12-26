@@ -1,0 +1,23 @@
+# private notes and keys: never on GitHub
+private/
+.env
+*.env
+.env.*
+*keys*.txt
+
+# recordings of a real voice, and models or samples from elsewhere
+phase0/voices/my-voice/
+phase0/voices/vendor/
+
+# made again by a command
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.hyperframes/
+install.log
+phase0/engine-test/hf/assets/gsap.min.js
+
+# results of the app later
+output/
+.claude/settings.local.json

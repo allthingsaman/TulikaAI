@@ -1,0 +1,13 @@
+{
+  "duration": 60,
+  "title": {"hi": "फ़ारस कैसे बना ईरान", "en": "How Persia became Iran"},
+  "label": {"old_hi": "फ़ारस", "old_en": "Persia", "new_hi": "ईरान", "new_en": "Iran"},
+  "milestones": [
+    {"t": 35, "year": "550 ई.पू.", "hi": "हख़ामनी साम्राज्य", "en": "Achaemenid Empire"},
+    {"t": 39, "year": "224 ई.", "hi": "सासानी साम्राज्य", "en": "Sasanian Empire"},
+    {"t": 43, "year": "1501", "hi": "सफ़वी वंश", "en": "Safavid dynasty"},
+    {"t": 47, "year": "1935", "hi": "नया नाम: ईरान", "en": "A new name: Iran"}
+  ],
+  "quote": {"head": "21 मार्च 1935", "hi": "दुनिया से कहा गया: ‘Persia’ नहीं, ‘Iran’ कहिए।", "en": "The world was asked to say ‘Iran’, not ‘Persia’."},
+  "note": "Engine test only. Dates checked: Achaemenid c. 550 BCE, Sasanian 224 CE, Safavid 1501, the name request took effect 21 March 1935."
+}
