@@ -249,6 +249,10 @@ hard sequences before they shoot them, for the same reason [S45].
 75. **Spend on timing and sound, not on drift.** Cheap animation feels good when the stills are strong, the few
     moves are sharp and the sound is rich. It feels cheap when everything floats a little for no reason. Why:
     early motion comics were called "wooden" for exactly this. [S35]
+75a. **3D made by code is for places, light and camera, never for a face that must act.** People are told by their outline, their
+    posture, their distance, their voice and the sound. And a place has life: a figure, doors, smoke, details, and it feels like the
+    country of the story. Why: code builds what is regular well and what is alive badly; an empty street of plain boxes reads as a
+    test, not a film. [the owner, 29 Dec 2026, after the first 3D trial]
 
 ---
 

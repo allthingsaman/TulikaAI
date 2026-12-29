@@ -1,6 +1,13 @@
 # Changelog
 
-## Not released yet: TA-001, learn first (research only, no app code)
+## Not released yet: after the research (29 Dec 2026)
+
+- **Stories come first.** `docs/plan.md` has a new first page (the steps of every film with the four yeses, which tool makes which shot,
+  the order of building); the pages of 27 Nov 2026 stay below it as older details. The README says the same.
+- **Playbook rule 75a,** from the owner's look at the first 3D trial: 3D made by code is for places, light and camera, never for a face
+  that must act, and a place needs life.
+
+## TA-001, learn first (research only, no app code)
 
 - **26 Dec 2026, part 1, the tools that already do this:** about 30 open tools and 22 paid products checked at
   their own pages. The lessons, without names: [docs/knowledge/what-exists.md](docs/knowledge/what-exists.md).

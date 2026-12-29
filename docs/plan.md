@@ -1,7 +1,9 @@
 # Tulika AI: how it will work, and the plan in phases
 
-**Status (26 Dec 2026):** planned in detail. Phase 0's laptop tests are partly done ([the results](../phase0/results/README.md)).
-Nothing else is built. The numbers marked *(est.)* are estimates; Phase 0 and each later phase replace them with real ones.
+**Status (29 Dec 2026):** the research is done ([what it changed](research.md)), and the order is new: **stories come first.**
+Section 0 below is the plan as it stands today. Sections 1 to 13 were written on 27 Nov 2026, when documentaries came first:
+their details still help, but where they disagree with section 0, section 0 wins. Nothing of the app is built yet. Numbers marked
+*(est.)* are estimates.
 
 *Tulika* is the paintbrush, in Sanskrit and Hindi. In this plan "you" is the person who makes the video.
 
@@ -9,46 +11,63 @@ Nothing else is built. The numbers marked *(est.)* are estimates; Phase 0 and ea
 
 ## 0. The whole idea on one page
 
-**One app, four ways in, one shared path.** Whatever you give it, the video goes through the same 9 stages:
-- a topic;
-- a brand's website;
-- a comic;
-- a story with a design.
+**You give an idea. Tulika is the director and the crew. You are the producer: you say yes or no.**
 
-Only the first two stages are different for each way in.
+**The one fixed rule: the story comes first.** Tulika writes it, you read it and approve it, and only then is any picture made.
+The app's code holds this rule: without your yes, nothing after the story can start, and a changed line asks you again.
 
-**Think of it as a small film studio:**
-- **Claude** is the director, the researcher, the writer and the art director. It decides, and writes its decisions as plain files.
-- **The app's code** is the crew: it fetches, draws, renders, times, checks and keeps track of the costs.
-- **Your laptop** is the studio: voices, animation drawn in code, moving the pictures, putting it all together.
-- **A rented RTX 4090** is the special-effects house, hired for a few hours per video for AI pictures and AI video shots. The app hires it, uses it and switches it off.
-- **You** are the producer and the voice. You approve 4 things per video and you narrate it.
-- **Your other apps finish the job:**
-  - **EditKaro** is the finishing room (Resolve, the final file);
-  - **ClipKaro** makes the teaser and the shorts;
-  - **PostKaro** posts.
+### The steps of every film
 
-**The brain: every shot gets the cheapest tool that makes it look professional** (section 2):
-
-| The shot | The tool |
-|---|---|
-| Words, maps, charts | Code |
-| Real things | Real pictures |
-| Scenes nobody photographed | AI pictures, moved by code |
-| Only the key moments | AI video |
-
-**We build it in 8 phases** (section 11). Phase 1 already gives you a real documentary from your laptop alone, at ₹0.
-
-| Phase | What you can make at the end | Rented card? | Sessions *(est.)* |
+| # | Step | What you see | Your yes |
 |---|---|---|---|
-| 0. Tests | Nothing yet: real timings and costs replace the estimates | One short session (~$5-10 credit) | 1-2 |
-| 1. The core + a 10-minute documentary | A documentary from a topic: research, script, maps, real pictures, your voice | No | 4-6 |
-| 2. Brand ads | An ad from a website, in 4 shapes and 3 lengths | No | 2-3 |
-| 3. The rented card | AI scenes and key AI video shots in any video | Yes | 3-4 |
-| 4. Long documentaries | 30-60 minute documentaries, and series | Yes | 2-3 |
-| 5. Stories with a design | Your story in a chosen look, with characters that always look the same | Yes | 3-5 |
-| 6. Comics and manga | A comic chapter turned into an animated video in its own style | Yes | 3-4 |
-| 7. Finishing | One command per way in, Windows, simple docs, your test list, then version 1.0 | — | 2-3 |
+| 1 | The idea | One to three questions, only about what is missing | |
+| 2 | The film in two sentences | Who, what they want, what is in the way | |
+| 3 | **The story** | A page to read, in Hindi or Hinglish: every scene, every spoken line | **Yes 1: the story** |
+| 4 | The look and the cast | Three short moving samples of one moment, then every person, place and thing with a picture | **Yes 2: the look** |
+| 5 | The rough film | The whole film as simple pictures with a rough voice, and the price of every costly shot | **Yes 3: the rough film and the price** |
+| 6 | The voice | You record the story. Its timing drives the pictures | |
+| 7 | The pictures | Each shot by the cheapest means that works (the list below) | |
+| 8 | Sound, the edit, the checks | Room sound, effects, music; the director's checklist and the [earning rules](../data/earning-rules.md) | |
+| 9 | You watch it | Changes in your words, by shot number | **Yes 4: the film** |
+| 10 | The hand-over | A timeline for DaVinci Resolve; EditKaro and PostKaro finish and post | |
+
+Tulika decides as a director does: by [the filmmaking playbook](../data/filmmaking-playbook.md), with a reason for every shot.
+
+### Which tool makes which shot
+
+The first line that fits wins. Everything on the laptop costs nothing.
+
+| # | The shot | The tool | Where |
+|---|---|---|---|
+| 1 | Words, numbers, maps, charts | Drawn by code | Laptop |
+| 2 | Something real that was photographed | The real picture, with its licence | Laptop |
+| 3 | A place, a building, a sky, light, a camera moving through a world | A 3D scene made by code, in a drawn look | Laptop |
+| 4 | People in a simple style: shadow figures, paper cut-outs, simple figures seen from afar | Figures drawn once and moved by code, the same in every shot | Laptop |
+| 5 | People in a rich painted look | An AI picture, moved by code | A rented card or a paid service: the price first, then your yes |
+| 6 | A key moment that needs real motion | AI video from an approved picture, guided by a simple 3D scene where the camera matters | The same: the price first |
+
+**3D made by code is for places, light and camera.** It is weak at acting people, so no film is planned that depends on faces
+acting in 3D. A place needs life: a figure, doors, smoke, details, and it feels Indian when the story is Indian.
+
+**Money:** everything stays free for now. Whatever would cost money is shown with its price first and waits for a yes.
+
+### The order of building
+
+| Step | What you can make at the end | Money |
+|---|---|---|
+| 1. The story desk | A story of yours, written and approved | none |
+| 2. The rough film | The look chosen from samples, and the whole film as a sketch | none |
+| 3. The first film | 60 to 90 seconds, finished, in your own voice, open in DaVinci Resolve | none |
+| 4. Richer pictures | AI pictures and a few AI video shots, a simple 3D scene as their guide | a rented card or a paid service, the price first |
+| 5. Longer stories | A story of many minutes, in chapters, with the same characters | as step 4 |
+| 6. Documentaries | A film from a topic: research, sources on screen, maps, real pictures (section 3) | mostly none |
+| 7. Ads | An ad from a brand's website (section 4) | mostly none |
+| 8. Comics | A comic turned into an animated video (section 5) | as step 4 |
+
+Steps 1 to 3 are the tasks TA-002 to TA-004. Each later step becomes a task when its turn comes.
+
+**Next to the other apps:** a recording of the creator goes into EditKaro; only an idea goes into Tulika. Tulika hands its film to
+EditKaro for DaVinci Resolve, and can make one missing shot for an EditKaro edit. Each works alone; they pass files.
 
 ---
 
@@ -558,6 +577,8 @@ output/<project>/
 ---
 
 ## 11. The phases in detail
+
+*Written on 27 Nov 2026. The order has changed: see "The order of building" in section 0.*
 
 Every phase is built, then tested on public material, with docs in simple words.
 
